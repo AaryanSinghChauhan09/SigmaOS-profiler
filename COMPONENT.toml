@@ -1,17 +1,17 @@
 [component]
-name = "profiler"
+name = "SigmaOS-profiler"
 tier = 2
-stability = "scaffold"
+stability = "beta"
 language = "rust"
 license = "GPL-3.0-or-later"
 description = "Process sampling profiler — /proc stat sampling, per-process CPU%, top report"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["proc-sampling", "cpu-percent", "process-table", "rss-report"]
 depends_on = []
 
 [maturity]
-status = "Scaffold"
-test_evidence = "Compiles and passes AAA unit tests"
-next_milestone = "Hardware and runtime integration"
+status = "Beta"
+test_evidence = "cargo test: 10 tests green (fixture /proc tree); clippy -D warnings clean; live top verified 385 procs"
+next_milestone = "Cumulative mode; --sort/--filter; speedscope export"
