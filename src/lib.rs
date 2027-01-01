@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! Process sampling profiler for SigmaOS — `/proc`-based CPU% sampling.
 //!
 //! Reads `/proc/<pid>/stat` jiffies (utime+stime), `/proc/<pid>/status`

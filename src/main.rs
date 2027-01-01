@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! sigmaos-profiler — /proc sampling profiler CLI.
 //!
 //! commands:

@@ -1,0 +1,1 @@
+**SigmaOS-profiler** · [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-profiler) · [Issues](https://github.com/AaryanSinghChauhan09/SigmaOS-profiler/issues) · [SigmaOS Wiki](https://github.com/AaryanSinghChauhan09/SigmaOS/wiki)
