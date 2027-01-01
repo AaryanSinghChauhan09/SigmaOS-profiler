@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: Process sampling profiler — /proc stat sampling, per-process CPU%, top report
- Process sampling profiler — /proc stat sampling, per-process CPU%, top report
+ SigmaOS component: Process sampling profiler — /proc stat sampling, per-process CPU%, top report
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
