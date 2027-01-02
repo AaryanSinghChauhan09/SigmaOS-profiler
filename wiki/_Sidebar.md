@@ -1,6 +1,7 @@
 ## SigmaOS-profiler
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-profiler — Development Plan
 - [profiler_Wiki](profiler_Wiki.md) — SigmaOS-profiler Component Wiki
 
 ## Fleet
